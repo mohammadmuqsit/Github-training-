@@ -1,2 +1,2 @@
 # Github-training-
-this is for traning
+this is for Github traning
